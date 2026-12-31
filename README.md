@@ -1,16 +1,26 @@
-## Hi there 👋
+```text
+$ llama-cli -m xy057-exp-Q4_K_M.gguf --host 0x57.cc --temp 0.5
 
-<!--
-**xy057/xy057** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+╭────────────────────────────────────────────────────────────────────────╮
+│  xy057-exp                                        [STATUS: NOCTURNAL]  │
+│  arch: homo_sapiens   quant: Q4_CAFFEINE   ctx: 64k                    │
+├────────────────────────────────────────────────────────────────────────┤
+│  endpoints                                                             │
+│    web    https://0x57.cc                                              │
+│    portal https://0vo.org                                              │
+│    mail   ov0@0vo.org                                                  │
+├────────────────────────────────────────────────────────────────────────┤
+│  loaded_tools (2)                                                      │
+│    * C++  [Built-in]                                                   │
+│    * tool_use  [Built-in]                                              │
+╰────────────────────────────────────────────────────────────────────────╯
 
-Here are some ideas to get you started:
+llama_init_from_file: kv_cache cleared
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> /info
+carbon-based small language model. runs on glucose & occasional ideas.
+
+> _
+──────────────────────────────────────────────────────────────────────────
+[model: xy057-exp] [tok/s: unstable]                       Ctrl+C to sleep
+```
